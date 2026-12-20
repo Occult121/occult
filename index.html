@@ -1,0 +1,133 @@
+<html> 
+<head> 
+</head> 
+<body>
+<h1><marquee  behavior ="scroll"  direction ="up">  DATA WAREHOUSE , DATA MINING </marquee></h1> 
+<br> 
+<nav> 
+<ul type ="square"> 
+<li><a href="#sp"> SPATIAL DATABASE </a></li> 
+<li><a href="#dm"> DATA MINING VS WEB MINING </a></li> 
+<li><a href="#o"> OUTLIERS ANALYSIS </a></li> 
+<li><a href="#dwh"> DATA WAREHOUSE ARCHITECTURE </a></li> 
+<li><a href="#data-discrete">  DATA DISCRETIZATION </a></li> 
+<li><a href="#etl"> ETL </a></li> 
+<li><a href="#olap"> OLAP </a></li> 
+<li><a href="#attributes">  ATTRIBUTES TYPES </a></li> 
+<li><a href="#update">  QUERY AND UPDATE -DRIVEN </a></li> 
+<li><a href="#data-mining types">  DATA MINING TYPES </a></li> 
+<li><a href="#decision tree">  DECISION TREES</a></li> 
+<ii><a href="#prediction"> PREDICTIVE APPROACH </a></li> 
+</ul> </nav> 
+<br> 
+<br> 
+<br> 
+<section id="sp" style ="background-color :white"> 
+<a target="_blank"  href="#Spatial databases and text databases">Spatial databases and text databases</a>   --- spatial databases are derived from geospatial  consortium and used to draw 3d geometric shapes , can add onto or modify existing 3d geometric shapes , have observer  reference and endowed with 3d spatial indexes as HH Code and Z Order 
+text databases are available in  word docs and text files and respond to Ad Hoc queries <br><br> 
+<a target="_blank" href="https://www.scaler.com/topics/spatial-data-mining/"><img src="https://ikcest-drr.data.ac.cn/static/upload/86/8670521c-5fad-11eb-8c4a-00163e0618d6_m.jpg" alt ="g"  width ="450" height ="400"></a> 
+<br> 
+</section> 
+<br> 
+<section id="dm" style ="background-color :LightGreen"> 
+While data mining deals with off –line structured text and numeric data  where patterns matched , web mining deals with on-line unstructured and semi structured text and numeric data where patterns not matched . web usage mining where web data stored in  web logs, web content mining that deals with semi structured hyper link of www and web structure mining that deals with page layout of www . challenges in  web mining ---- data segmentation 
+<br>
+<img src="https://www.collidu.com/media/catalog/product/img/9/5/95b9bad8c704ce4d3e9a94d7c5d532b797a3897285f430ce9de51fa55160dc15/data-mining-vs-web-mining-slide1.png" alt="h" width ="250"  height ="250"> 
+<br> 
+<br> 
+</section> 
+<br> 
+<section id ="o" style="background-color :blue"> 
+<font color ="white"> 
+Where the data has outliers , decision tree induction is used and binary trees are pruned to off set this kind of data in  pre or post pruning , wherein   post pruned trees are a reliable approach 
+Outliers analysis can include clustering and regression and clustering preferred than regression testing 
+
+</font> 
+<br> 
+</section>
+<br> 
+<section id="dwh"  style ="background-color :LightGrey"> 
+A dwh [data warehouse]  --- 3 tier layered architecture that has foll layers ----<br> 
+<ol type="1"> 
+<li>  bottom layer ---- centralized RDBMS  servers + MDDBMS  -- parallel  processing + improved scalable</li> 
+<li> middle layer --- OLAP  servers </li>
+<li>  top layer ---- users programs that interact with OLAP</li> 
+</ol> 
+<br> 
+<a target="_blank" href="https://www.educba.com/three-tier-data-warehouse-architecture/"><img src="https://cdn.educba.com/academy/wp-content/uploads/2020/01/Three-Tier-Data-Warehouse-Architecture-2.jpg" alt="g" width="350" height="350"></a> 
+</section> 
+<br> 
+<section id="data-discrete"   style ="background-color : black"> 
+<font color ="white"> 
+Data discretization  deals with a continuous range of attributes, in split , merge or concept hierarchy that provides a hierarchy of attributes , used in   dimensional data reduction , in data granularity levels 
+</font> 
+<img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*HMnSGhAODKC6eo8bejuzxA.png" alt="g" width ="350"  height ="350"> 
+</section> 
+<br> 
+<section id="etl" style ="background-color :grey"> 
+<A TARGET="_BLANK" HREF="https://gem-corp.tech/big-data/etl-in-data-warehouse-the-definitive-guide/"><IMG SRC="https://d1t3fa9urj02mq.cloudfront.net/wp-content/uploads/2024/08/etl-in-dw-webp-768x567.webp" ALT ="G" WIDTH ="350"  HEIGHT="350"></A> 
+</section> 
+<br>
+<section id ="olap"  style ="background-color "mauve"> 
+OLAP --- online analytical processing ---- just query and analysis ---- performs faster indexing to precomputed summarized data ---- de normalized tables ---- historical data ----operational intelligence --- slice + dice data or performs projection  operations on dimensions of data cubes ---- roll up, drill down ----- servers --- rolap, molap etc. rolap greatly scalable less flexible than molap.  Molap where if numbers of dimensions of data cubes>3 are  poly cubes and storage in  array, multi dimensional storage search engines. Molap less scalable more flexible  than rolap.  Olap e.gs Erwin  , cognos , informatica , power builder . etc. olap in  conformance of FASMI  principles 
+<br> 
+Roll up ----	From  low level - high level abstraction in  generalization <br> 
+Drill down 	From   high level - low level abstraction  In specialization <br> 
+Slice and dice data	Performs projection operations on  data cube dimensions <br> 
+Pivot data 	Rotate and cross – tabulate data <br> 
+Sort data <br> 	Select nominal attributes<br> <br> 
+<br> 
+<img src="https://blogger.googleusercontent.com/img/a/AVvXsEhkUhDDVvyTvwhMkuRpZ18U4wvSdRB36AiMesnM8N4SR-OlnZ1rprTgVR22g5DMPlpt1kqV8WClL6redOOx-Ts6zUPqKjmrzSrsssb1ILVQq_tidr2rg40-15Z0m50JtcmA68jY6nj8ITu-gLk793HDar3grjMiUoyKGIf2d4otzU25eMVFjSFFNCVY=s16000" alt="rs" width="400" height="400">
+</section> 
+<br> 
+<section id="attributes" style ="background-color :yellow" > 
+Nominal attributes 
+Data order is not important  though important Is  difference in  data intervals 
+e.gs e.gs zip codes of countries  <br><br>
+Ordinal  attribute s
+Data order is important though not important is  difference In data  intervals 
+e.gs socio – economic status <br> 
+Interval  attributes 
+Important is data order + difference in  data intervals 
+e.gs ----- <br> 
+Ratio attributes
+Important is data order , difference  In data  intervals and a 0. 0 where 0.0 =none or no data 
+e.gsenzymes, concentration , temperatures In kelvin  
+<br> 
+</section>
+<br> 
+<section id="update" style="background-color :green">
+<font color ="white"> 
+Query and  update --- driven approaches -----query ---- on  heterogeneous databases , use wrappers ,mediator classes ,more expensive, less scalable 
+Update --- on  heterogeneous databases , instead of wrappers or mediators , herein data stored  in  separate warehouses prior to processing , more scalable , less expensive 
+</font> 
+</section>
+<br> 
+<section id="data-mining types" style="background-color:LightBlue"> 
+	Association rule mining ----finds frequent patterns + correlated data and   uses support , support count , confidence where antecedent foll consequent and generic measure lift , that finds rule interestingness , 0<lift<1 . all strong association  rules are not interesting and correlation does not imply causation.  Apriori property states that  mean  of sum of sequential  patterns smaller than sequential  subpaterns. Apriori algorithm uses join + prune , where In join , it links each of k+1 items  from  k data to itself , thereafter in prune , it iterates in  k no of passes
+<br> 
+	Classification  --- discrete unordered data dealing ,causes grouping of similar data . unlike eager type , lazy classification = unsupervised learning where target  attributes or end result not explicit . e.gs of eager type --- Bayesian e.gs of lazy type – clustering , case based reasoning 
+<br> 	Regression --- e.gs of past . linear regression --- a stline between 1  independent predictor variable and 1dependent response variable, non –linear regression – a quadratic equation between 2 or > 2 independent predictors and  1 dependent response variables 
+<br>	Clustering --- a hierarchical data decomposition , can be agglomerative , divisive and  k means clustering that considers only labeled data 
+<br> 	Outliers analysis--- clustering preferred than regression  testing 
+<br> 
+</section> 
+<br> 
+<section id="decision tree" style="background-color :white"> 
+<a target="_blank" href="https://www.researchgate.net/figure/Example-of-decision-tree-data-mining-process-Figure-4-Elements-of-data-mining_fig1_263934256"><img src="https://www.researchgate.net/publication/263934256/figure/fig1/AS:1052549071269888@1627958662590/Example-of-decision-tree-data-mining-process-Figure-4-Elements-of-data-mining.ppm" alt="g" width="300"  height="300"></a> 
+</section> 
+<br> 
+<section id="prediction" style ="background-color :green"> 
+<font color ="white" > 
+Prediction ---- continuous  ordered data, fol a trend in  data patterns 
+</font> 
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_QnedAhDIWpXgCNiaVrbElLZ1jcFG2XrtMIkgEbGeDpEnCcyCrWuCOyCu&s=10" alt="rs" width="250"  height="250"> 
+</section> 
+<br> 
+</body> 
+</html> 
+
+
+
+
+
